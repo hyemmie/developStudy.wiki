@@ -64,7 +64,7 @@ switch (food) {
 ```
  조건이 여러 개일 때 사용 가능하다.
 
-+ False값을 반환하는 경우
+ +False값을 반환하는 경우
  
  * false
  * undefined: 값을 할당하지 않은 변수는 undefined 값을 가진다.
