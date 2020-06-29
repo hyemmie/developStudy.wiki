@@ -2,11 +2,11 @@
 
 Conditional Statement : 정적인 웹 문서에 동작을 부여하는 프론트엔드 개발 언어
 
-> A. Block문
-> B. 조건문 
-> C. 논리연산자
-> D. 삼항조건연산자
-> E. 비교연산자
+> + A. Block문
+> + B. 조건문 
+> + C. 논리연산자
+> + D. 삼항조건연산자
+> + E. 비교연산자
  
 ## A. Block문
 
@@ -64,7 +64,7 @@ switch (food) {
 ```
  조건이 여러 개일 때 사용 가능하다.
 
- +False값을 반환하는 경우
+ False값을 반환하는 경우
  
  * false
  * undefined: 값을 할당하지 않은 변수는 undefined 값을 가진다.
