@@ -8,6 +8,7 @@ Conditional Statement : 정적인 웹 문서에 동작을 부여하는 프론트
 > + D. 삼항조건연산자
 > + E. 비교연산자
  
+
 ## A. Block문
 
  Block문은 '{ }', 중괄호에 의해 범위가 결정된다.  
@@ -16,6 +17,7 @@ Conditional Statement : 정적인 웹 문서에 동작을 부여하는 프론트
 
  코드를 묶는 가장 기본적인 문법  
  
+
 
 ## B. 조건문 
 
@@ -77,6 +79,7 @@ switch (food) {
  * nan
  * The empty string(“”)
 
+
 ## C.논리연산자 (Logical Opertator)
 
 1. && : And
@@ -90,6 +93,7 @@ switch (food) {
 * var somethingElse = true && 100; console.log(somethingElse);  
 // 100을 반환  
 && 연산자의 우선순위가 더 높다.
+
 
 ## D.삼항조건연산자 (Tenary Operator)
  
@@ -110,6 +114,7 @@ if (isNightTime) {
 ``` Javascript
 isNightTime ? console.log('Turn on the lights!') : console.log('Turn off the lights!');
 ```
+
 
 ## E. 비교연산자 (Comparison Operater)
 
