@@ -85,7 +85,7 @@ switch (food) {
  
 * var somethingElse = true && 100; console.log(somethingElse);
 // 100을 반환
-+ && 연산자의 우선순위가 더 높다.
++&& 연산자의 우선순위가 더 높다.
 
 ## D.삼항조건연산자 (Tenary Operator)
  
