@@ -16,7 +16,7 @@
 
 - 자바 스크립트에서 함수를 만드는 하나의 방법.
 
-![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png](./3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png)
+![](https://github.com/hyemmie/developStudy/blob/master/3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png)
 
 *anatomy of a function declaration*
 
@@ -43,11 +43,11 @@
 
 > Parameters and Arguments (매개 변수와 인자)
 
-![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.14.png](3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.14.png)
+![](https://github.com/hyemmie/developStudy/blob/master/3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.14.png)
 
 - 함수 외부에서 어떤 값들을 받아 와서 그 값들을 함수의 본체에서 사용하고 싶을 경우 함수의 선언 단계에서 일종의 *placeholder*로서  *parameters*를 명시한다. 선언된 *parameters*는 함수 안에서 변수와 같은 방식으로 사용된다. width
 
-![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.28.png](3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.28.png)
+![](https://github.com/hyemmie/developStudy/blob/master/3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__8.08.28.png)
 
 - *parameters*를 명시한 함수를 호출할 때는 각각의 *parameter* 에 전달 될 값(value)을 입력해주어야 하는데, 이것들을 *arguments* 라고 부른다.
 - *default parameters*(ES6): 만약 *parameters* 가 명시된 함수를 호출할 때 값을 전달해주지 않았다면  `undefined` 가 반환되는데 이런 문제점을 방지하기 위하여 함수 parameter에 설정된 기본값을 의미한다.
@@ -183,7 +183,7 @@ const planetNeedsWater = (day) => {
 
 - 전달되는 *parameters* 가 하나일 경우 `()`  생략할 수 있다.
 
-![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-29__10.17.51.png](3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-29__10.17.51.png)
+![](https://github.com/hyemmie/developStudy/blob/master/3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-29__10.17.51.png)
 
 - *function body* 가 **한 줄**로 되어있는 경우 `{}`  기호를 생략할 수 있고 이 경우 `return`  키워드가 없어도 결과 값이 자동으로 반환된다. 이를 *implicit return* 이라고 한다.
 
