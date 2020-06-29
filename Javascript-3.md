@@ -16,7 +16,7 @@
 
 - 자바 스크립트에서 함수를 만드는 하나의 방법.
 
-![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png](3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png)
+![3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png](./3%20Functions%205692c6a2a4e1464a955fa0c53306ed45/_2020-06-28__7.44.32.png)
 
 *anatomy of a function declaration*
 
