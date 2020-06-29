@@ -87,7 +87,7 @@ switch (food) {
 
 3. ! : Not
  
-* var somethingElse = true && 100; console.log(somethingElse);
+* var somethingElse = true && 100; console.log(somethingElse);  
 // 100을 반환  
 && 연산자의 우선순위가 더 높다.
 
