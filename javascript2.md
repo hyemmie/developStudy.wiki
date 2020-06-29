@@ -15,7 +15,8 @@ Conditional Statement : 정적인 웹 문서에 동작을 부여하는 프론트
  코드를 묶는 가장 기본적인 문법
  
 
- ## B. 조건문 
+## B. 조건문 
+
 ``` Javascript
 if (true) {
   console.log('This message will print!');
@@ -64,6 +65,7 @@ switch (food) {
  조건이 여러 개일 때 사용 가능하다.
 
 + False값을 반환하는 경우
+ 
  * false
  * undefined: 값을 할당하지 않은 변수는 undefined 값을 가진다.
  * null: null타입은 딱 한 가지 값, null을 가질 수 있다.
@@ -81,9 +83,9 @@ switch (food) {
 
 3. ! : Not
  
-+ var somethingElse = true && 100; console.log(somethingElse);
+* var somethingElse = true && 100; console.log(somethingElse);
 // 100을 반환
-* && 연산자의 우선순위가 더 높다.
++ && 연산자의 우선순위가 더 높다.
 
 ## D.삼항조건연산자 (Tenary Operator)
  
@@ -106,4 +108,8 @@ isNightTime ? console.log('Turn on the lights!') : console.log('Turn off the lig
 ```
 
 ## E. 비교연산자 (Comparison Operater)
+
++  == 동등연산자 : 두 피연산자의 자료형이 같지 않은 경우 같아지도록 변환한 후, 엄격비교를 수행합니다. 피연산자가 모두 객체라면, JavaScript는 내부 참조를 보고, 둘 다 메모리의 같은 객체를 바라보고 있는지 판별합니다.
++ != 부등연산자 : 두 피연산자가 같지 않은 경우 참을 반환한다.
+
 
