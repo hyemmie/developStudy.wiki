@@ -10,9 +10,9 @@ Conditional Statement : 정적인 웹 문서에 동작을 부여하는 프론트
  
 ## A. Block문
 
- Block문은 '{ }', 중괄호에 의해 범위가 결정된다.
- 일반적으로 제어 흐름 문(if, for, while)과 함께 사용된다.
- 코드를 묶는 가장 기본적인 문법
+ Block문은 '{ }', 중괄호에 의해 범위가 결정된다.</br>
+ 일반적으로 제어 흐름 문(if, for, while)과 함께 사용된다.</br>
+ 코드를 묶는 가장 기본적인 문법</br>
  
 
 ## B. 조건문 
@@ -85,7 +85,7 @@ switch (food) {
  
 * var somethingElse = true && 100; console.log(somethingElse);
 // 100을 반환
-+&& 연산자의 우선순위가 더 높다.
+ && 연산자의 우선순위가 더 높다.
 
 ## D.삼항조건연산자 (Tenary Operator)
  
