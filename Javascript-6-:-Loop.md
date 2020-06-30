@@ -162,7 +162,7 @@ for (let i = 0; i < 10; i++) {
 let num = 0;
 
 while(num < 10) {
-    if (num % 2 == 0) continue;
+    if (num % 2 == 0) continue; // continue를 만난 경우 아래 코드는 실행되지 않고 곧바로 조건 검사식으로!
     num++;
     console.log(num);
 }
