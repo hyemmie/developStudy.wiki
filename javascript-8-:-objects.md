@@ -423,7 +423,7 @@ myObj.loggerB();    // 'abc'
  접근자란 객체 지향 프로그래밍에서 객체가 가진 프로퍼티 값을 객체 바깥에서 읽거나 쓸 수 있도록 제공하는 메서드를 말합니다.(잘 안쓰다고 한다.)
  
 
- ###1.getter(획득자)
+ ### 1.getter(획득자)
 
 
 ``` Javascript
@@ -449,7 +449,7 @@ alert(user.fullName); // John Smith
  - getter 메서드는 obj.propName을 사용해 프로퍼티를 읽으려고 할 때 실행된다.
  - 접근자 프로퍼티를 사용하면 함수처럼 호출 하지 않고, 일반 프로퍼티에서 값에 접근하는 것처럼 평범하게 user.fullName을 사용해 프로퍼티 값을 얻을 수 있다.
 
-## setter
+ ### 2.setter
 
 ``` Javascript
 set propName(value) {
