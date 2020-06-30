@@ -1,7 +1,8 @@
 # 8. Objects
-==================
 
-# 객체 ( Objects )  
+
+# 객체 ( Objects ) 
+ 
  1. 자바스크립트는 객체(object) 기반의 스크립트 언어이며 자바스크립트를 이루고 있는 거의 *모든 것* 이 객체이다.   
  2. 원시 타입(Primitives)을 제외한 나머지 값들(함수, 배열, 정규표현식 등)은 모두 객체이다.    
  3. 자바스크립트의 객체는 키(key)와 값(value)으로 구성된 프로퍼티(Property)들의 집합이다.   
@@ -30,6 +31,7 @@ console.log(student)
 student = {}
 // TypeError: Assignment to constant variable.
 ```
+
 
 ## 객체 리터럴 ( Objects Literal )
 
@@ -106,6 +108,7 @@ console.log(classElection.place); // undefined
  key-values 쌍은 콤마(,)로 분리된다.  
  모든 키는 고유하지만 values는 그렇지 않다.
  객체의 key-valuse 쌍을 속성이라고도 한다.
+
 
 ## for-in문
 
@@ -233,7 +236,7 @@ console.log(changeItUp(origNum, origObj));
 //undefined
 ```
 
-==================
+
  + ex)
 
 
@@ -277,7 +280,6 @@ console.log(baz === bar);      // true
  변수 baz에는 변수 bar의 값을 할당하였다. 
  결국 변수 baz와 변수 bar는 동일한 객체를 가리키는 참조값을 저장하고 있다. 따라서 변수 baz와 변수 bar의 참조값은 동일하다.
 
-==================
 
   + 문제
 
@@ -468,7 +470,7 @@ set propName(value) {
 
 ## 팩토리 함수 ( factory functions )
 
-여러 조합을 이용해 함수를 생성하는 방식
+ 여러 조합을 이용해 함수를 생성하는 방식
 
 ``` Javascript
 // A factory function that accepts 'name', 
