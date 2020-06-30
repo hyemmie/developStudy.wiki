@@ -167,6 +167,6 @@ while(num < 10) {
     console.log(num);
 }
 ```
-
+- `break`와 `continue`는 삼항 연산자와는 사용할 수 없다 ex) `x > 3 ? break : continue;` 불가! 
 
 
