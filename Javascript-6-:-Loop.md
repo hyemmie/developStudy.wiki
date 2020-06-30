@@ -10,11 +10,11 @@ Loop
 
 ## 1. For statement (for 문)
 
-- *initialization*(초기문) : 루프문에 사용될 반복자(*iterator*)를 선언하고 초기화 해주는 영역 
+- *initialization*(초기문) : 루프문에 사용될 인덱스를 선언하고 초기화 해주는 영역 
 
 - *stopping condition*(조건문) : 루프문이 종료되는 조건을 명시해주는 영역 -> **무한 루프**가 일어나지 않도록 주의! --> 조건문은 최종적으로 Boolean 값으로 변경 (참이면 true / 거짓이라면 false)
 
-- *iteration statement*(증감문) : 루프문이 새롭게 반복될 때마다 발생하는 업데이트를 명시하는 영역 -> 주로 반복자 증감식 사용
+- *iteration statement*(증감문) : 루프문이 새롭게 반복될 때마다 발생하는 업데이트를 명시하는 영역 -> 주로 인덱스 증감식 사용
 
 ```
 // structure of 'For statement'
