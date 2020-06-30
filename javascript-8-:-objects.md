@@ -127,7 +127,7 @@ for (let key in mobile) {
 }
 ```
 
- 질문 : key = prop와 같은 키워드인가?
+
  
 ``` Javascript
 var array = ['one', 'two'];
