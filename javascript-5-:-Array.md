@@ -1,6 +1,6 @@
 # 5. Array (배열)
 
-
+  
 
 ## 5.1  Array란?
 
@@ -20,9 +20,9 @@ let jsArray = []   //빈 Array를 선언할 수도 있다
 let jsArray = Array()
 ```
 
+  
 
-
-
+  
 
 ## 5.2  Array 의 인덱스
 
@@ -42,7 +42,7 @@ const jsArray = [ 'a', 'b', 'c', 'd', 'e' ]
 
 * **1부터 시작하는 것이 아님에 주의!**
 
-  
+    
 
 #### 참고. Python과의 차이!
 
@@ -60,9 +60,9 @@ pyArray = ['a', 'b', 'c']
 print(pyArray[-1])  # 'c' 출력
 ```
 
+  
 
-
-
+  
 
 ## 5.3  let 과 const의 차이?
 
@@ -88,9 +88,9 @@ constArray = [1, 2, 3]				//재할당! Error!
 
 ​	*mutable 이란 Array 의 element 하나하나를 바꾸는 것은 가능하다는 뜻
 
+  
 
-
-
+  
 
 ## 5.4  Array 의 길이 
 
@@ -101,7 +101,7 @@ let jsArray = [ 'a', 'b', 'c', 'd', 'e' ]
 console.log(jsArray.length)		// 5
 ```
 
-
+  
 
 #### 참고. Python과의 차이!
 
@@ -117,7 +117,9 @@ pyArray = ['a', 'b', 'c']
 print(len(pyArray))  # 3
 ```
 
+   
 
+  
 
 ## 5.4  여러가지 method
 
@@ -139,7 +141,7 @@ jsArray.unshift('A', 'B')
 // jsArray = ['A', 'B', 'a', 'b', 'c', 'd']
 ```
 
-
+  
 
 **요소 제거**
 
@@ -168,7 +170,7 @@ jsArray.shift()
 //  jsArray = ['c', 'd']
 ```
 
-
+  
 
 * join :  Array의 요소들을 이어붙여 문자열로 반환
 
@@ -179,71 +181,109 @@ console.log(jsArray.join(''))	// abcd
 console.log(jsArray.join('-'))	// a-b-c-d
 ```
 
-
+  
 
 * slice :   Array 에 범위를 지정해 잘라낸다. 	**slice(시작index, 끝index)** 
 
 ```javascript
 let jsArray = ['a', 'b', 'c', 'd', 'e']
-let x = jsArray.slice(2)	//[2] 부터 끝까지     x = ['c', 'd', 'e']
-let y = jsArray.slice(2,4)	//[2] 이상 [4] 미만   y = ['c', 'd']
+let x = jsArray.slice(2)	//[2] 부터 끝까지    x = ['c', 'd', 'e']
+let y = jsArray.slice(2,4)	//[2] 이상 [4] 미만  y = ['c', 'd']
 ```
 
+  
 
+* splice :  요소를 Array내의 특정 index 앞에 insert 하거나, replace한다
 
-* splice : 
+  splice( index,  **0 or 1**,   Element )
+
+  0이면 insert, 1이면 replace
 
 ```javascript
 let jsArray = ['a', 'b', 'c', 'd']
-jsArray.splice()
+
+jsArray.splice(1, 0, 'B') 
+// jsArray = ['a', 'B', 'b', 'c', 'd']
+
+jsArray.splice(1, 0, 'C') 
+// jsArray = ['a', 'C', 'b', 'c', 'd']
 ```
 
+  
 
-
-* concat : 
+* concat :  두개의 Array를 붙인다.
 
 ```javascript
-let jsArray = ['a', 'b', 'c', 'd']
-let jsArray = ['a', 'b', 'c', 'd']
+let jsArray1 = ['a', 'b', 'c', 'd']
+let jsArray2 = ['e', 'f', 'g', 'h']
 
-jsArray.concat()
+let jsArray3 = jsArray1.concat(jsArray2)
+// jsArray3 = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
 ```
 
+  
 
-
-* indexOf : 해당 요소가 존재하면, 
+* indexOf : 해당 요소의 인덱스를 반환
 
 ```js
 let jsArray = ['a', 'b', 'c', 'd']
+
 let index = jsArray.indexOf('c')
 // index = 2
+
 let index = jsArray.indexOf('e')
 // index = -1  (없으면 -1 을 반환한다)
 ```
 
+  
 
+더 많은 methods 는 아래의 링크에서.
 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
 
+  
+
+  
 
 ## 5.5  Array 와 함수
 
 * 함수의 입력으로 Array를 받는 경우
 
 ```js
+let jsArray = ['a', 'b', 'c', 'd']
 
+function addE(arr) {
+    arr.push('e')
+}
+addE(jsArray)	//jsArray = ['a', 'b', 'c', 'd', 'e']
 ```
 
-
+  
 
 * Array 의 요소로 함수를 받는 경우
 
 ```js
+const func1 = function () {
+  console.log('output1')
+}
 
+function func2 () {
+  console.log('output2')
+}
+
+const func3 = () => {console.log('output3')}
+
+let funcArray = [func1, func2, func3];
+console.log(funcArray)
+// [ [Function: func1], [Function: func2], [Function: func3] ]
+
+funcArray[1]()
+// output2
 ```
 
+  
 
-
-
+  
 
 ## 5.6  Nested Array (다차원 배열)
 
