@@ -449,7 +449,7 @@ alert(user.fullName); // John Smith
  - getter 메서드는 obj.propName을 사용해 프로퍼티를 읽으려고 할 때 실행된다.
  - 접근자 프로퍼티를 사용하면 함수처럼 호출 하지 않고, 일반 프로퍼티에서 값에 접근하는 것처럼 평범하게 user.fullName을 사용해 프로퍼티 값을 얻을 수 있다.
 
- ### 2.setter
+ ### 2.setter(설정자)
 
 ``` Javascript
 set propName(value) {
