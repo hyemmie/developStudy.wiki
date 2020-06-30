@@ -16,7 +16,7 @@ Loop
 
 - *iteration statement*(증감문) : 루프문이 새롭게 반복될 때마다 발생하는 업데이트를 명시하는 영역 -> 주로 인덱스 증감식 사용
 
-```
+```javascript
 // structure of 'For statement'
 
 for (initialization; stopping condition; iteration statement) {
@@ -38,7 +38,7 @@ for (let i = 10; i >= 0; i--) {
 
 - 배열 등 여러 요소를 가진 자료형을 순환하는데도 유용하게 사용한다. (이렇게 사용할 경우 배열의 길이를 *stopping condition*으로 사용하는 경우가 많음!)
 
-```
+```javascript
 const animals = ['dog', 'cat', 'cow']
 
 for (let i = 0; i < animals.length; i ++) {
@@ -50,7 +50,7 @@ for (let i = 0; i < animals.length; i ++) {
 ### Nested Loops (다중 for문)
 
 - for문 안에 for문, 그 안에 또 다른 for 문, 그 안에 또 다른 for문 ..... 
-```
+```javascript
 for (let i = 1; i < 10; i++) {
     for (let j = 1; j < 10; j++) {
         console.log(`${i} * ${j} = ${i * j}`);
@@ -73,7 +73,7 @@ for (let i = 1; i < 10; i++) {
 
 - `for` 문에 `()` 사이에 한번에 명시했던 3가지 표현식(*initialization* / *stopping condition* / *iteration statement*)을 분리
 
-```
+```javascript
 // structure of 'While Loop'
 
 initialization
@@ -99,7 +99,7 @@ while (counterTwo < 4) {
 
 - 기본적으로 `while`문과 동일하지만 '조건 검사 -> 코드 실행'이 아니라 코드 먼저 실행하고 조건 검사하는 반복문 **최소한 한 번**은 반복문이 실행된다.
 
-```
+```javascript
 let dice = 0;
 let cnt = 0;
 
@@ -130,7 +130,7 @@ console.log(cnt);
 - `switch` 문에서 등장
 - 루프문에서는 주로 `if` 문과 함께 사용되며, `break` 키워드를 만나면 나머지 코드는 실행되지 않고 **가장 가까운** 반복문을 빠져나간다. 이 때, 남아있는 코드들은 실행되지 않는다.
 
-```
+```javascript
 let dice = 0;
 
 while(1) {
@@ -150,7 +150,7 @@ while(1) {
 - 마찬가지로 주로 if문과 함께 사용되며 `continue` 키워드를 만나면 나머지 코드는 실행되지 않고 조건 검사식으로 되돌아 간다!
 > 이때, for문이라면 증감문을 실행하고 조건 검사식으로 넘어가지만 while 문은 증감문이 루프문의 실행 코드 내에 존재하기 때문에 `continue` 밑에 증가문이 존재한다면 무한루프가 발생할 수도 있다!
 
-```
+```javascript
 for (let i = 0; i < 10; i++) {
     if (i % 2 == 0) continue;
     console.log(i);
