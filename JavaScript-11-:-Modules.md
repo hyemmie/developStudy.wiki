@@ -104,7 +104,9 @@ function isGlutenFree() {
 export { specialty as chefsSpecial, isVegetarian as isVeg };
 export default isGlutenFree;
 ```
-\
+
+
+
 ``` js
 export let Menu = {};
 
@@ -119,9 +121,10 @@ let isGlutenFree = function() {
 export default isGlutenFree;
 ```
 named export와 default export의 혼용은 피하는 것이 좋지만, 가끔 유용한 경우도 있다.
+
 \
 \
-\
+
 ## require
 
 1. 기본적인 require 방법
@@ -134,8 +137,8 @@ function displayAirplane() {
 
 displayAirplane();
 ```
-\
-\
+
+
 ## import (ES6에서 지원)
 
 ES6에서는 모듈을 가져올 때 import 키워드를 제공한다.
@@ -148,6 +151,7 @@ import + 가져올 모듈 이름 + from + 모듈이 로드될 파일
 import의 경우 require와는 다르게 확장자 없이 모듈을 가져올 파일의 이름만 적으면 된다.
 \
 \
+\
 2. named import (ES6에서 지원)
 ``` js
 import { specialty, isVegetarian } from './menu';
@@ -155,14 +159,20 @@ import { specialty, isVegetarian } from './menu';
 기본적인 import 방법과 비슷하고, 가져올 모듈 이름들을 {}안에 넣어 불러온다.
 \
 \
+\
 3. import named import
+
 export named export와 쌍을 이루기 위해 추가한 챕터인 것 같다 ㅎㅎ
+
 export named export의 경우 변수/함수를 선언하면서 맨 앞에 export 키워드를 추가하고 추가적인 export 문은 사용하지 않는다는 차이가 있지만,
 이렇게 export된 모듈을 import할 때에는 위의 named import 방법을 그대로 사용한다.
 \
 \
+\
 4. import as
+
 export as로 다른 이름을 설정하여 export한 경우 그 이름으로 import해야 한다.
+\
 \
 \
 5. combining import statements
@@ -171,8 +181,7 @@ import { specialty, isVegetarian, isLowSodium } from './menu';
 
 import GlutenFree from './menu';
 ```
-\
-export default로 export한 모듈을 named import로 가져올 경우 오류가 났음. 
+export default로 export한 모듈을 named import로 가져올 경우 오류가 난다.
 ``` js
 import {availableAirplanes, flightRequirements, meetsStaffRequirements, meetsSpeedRangeRequirement } from './airplane'; // TypeError
 
