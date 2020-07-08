@@ -225,6 +225,7 @@ export default meetsSpeedRangeRequirements;
 
 export default로 export한 모듈을 named import로 가져올 경우 오류가 난다.
 
+-> export default는 하나만 할 때
 
 ``` js
 import {availableAirplanes, flightRequirements, meetsStaffRequirements, meetsSpeedRangeRequirement } from './airplane'; // TypeError
