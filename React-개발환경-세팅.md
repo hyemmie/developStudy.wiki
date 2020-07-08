@@ -55,7 +55,7 @@ iojs -> N/A (default)
 
 ### 1. 설치
 ```
-$ nvm install 8.10.10
+$ nvm install 8.10.0
 ```
 
 ### 2. 확인
