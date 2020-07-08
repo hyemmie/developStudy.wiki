@@ -19,7 +19,7 @@ module.exports = Airplane;
 ```
 \
 \
-2. export 축약문 (export하는 동시에 정보 생성)
+2. export 축약문 (export하는 동시에 변수/함수 선언)
 ``` js
 let Airplane = {};
 
@@ -104,6 +104,24 @@ function isGlutenFree() {
 export { specialty as chefsSpecial, isVegetarian as isVeg };
 export default isGlutenFree;
 ```
+/
+``` js
+export let Menu = {};
+
+export let specialty = '';
+export let isVegetarian = function() {
+}; 
+export let isLowSodium = function() {
+}; 
+let isGlutenFree = function() {
+};
+
+export default isGlutenFree;
+```
+named export와 default export의 혼용은 피하는 것이 좋지만, 가끔 유용한 경우도 있다.
+/
+/
+/
 ## require
 
 1. 기본적인 require 방법
@@ -147,3 +165,17 @@ export named export의 경우 변수/함수를 선언하면서 맨 앞에 export
 export as로 다른 이름을 설정하여 export한 경우 그 이름으로 import해야 한다.
 \
 \
+5. combining import statements
+``` js
+import { specialty, isVegetarian, isLowSodium } from './menu';
+
+import GlutenFree from './menu';
+```
+\
+export default로 export한 모듈을 named import로 가져올 경우 오류가 났음. 
+``` js
+import {availableAirplanes, flightRequirements, meetsStaffRequirements, meetsSpeedRangeRequirement } from './airplane'; // TypeError
+
+import {availableAirplanes, flightRequirements, meetsStaffRequirements } from './airplane';
+import meetsSpeedRangeRequirements from './airplane'; // 오류 없음
+```
