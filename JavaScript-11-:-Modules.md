@@ -104,7 +104,7 @@ function isGlutenFree() {
 export { specialty as chefsSpecial, isVegetarian as isVeg };
 export default isGlutenFree;
 ```
-/
+\
 ``` js
 export let Menu = {};
 
@@ -119,9 +119,9 @@ let isGlutenFree = function() {
 export default isGlutenFree;
 ```
 named export와 default export의 혼용은 피하는 것이 좋지만, 가끔 유용한 경우도 있다.
-/
-/
-/
+\
+\
+\
 ## require
 
 1. 기본적인 require 방법
