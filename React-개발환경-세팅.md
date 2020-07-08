@@ -35,7 +35,7 @@ export NVM_DIR="$HOME/.nvm"
 
 ### 4. 재시작
 ```
-source ~/.bash_profile
+$ source ~/.bash_profile
 ```
 
 ### 5. 확인
@@ -55,15 +55,15 @@ iojs -> N/A (default)
 
 ### 1. 설치
 ```
-nvm install 8.10.10
+$ nvm install 8.10.10
 ```
 
 ### 2. 확인
 ```
-node -v 
+$ node -v 
 // v8.10.0
 
-npm -v 
+$ npm -v 
 // v5.6.0
 ```
 홈페이지에서 제공하는 최신 버전은 12지만 현재 현업에서 가장 많이 사용하는 node.js의 버전이 8이고, 많은 라이브러리 또한 8 버전에 맞춰 개발되어 있으므로 일단 8버전 설치. 
@@ -89,18 +89,17 @@ create-react-app은 리액트 프로젝트에 필요한 패키지들을 묶어 �
 
 ### 1. yarn 설치
 ```
-npm install -g yarn
+$ npm install -g yarn
 ```
 
 ### 2. create-react-app 설치
 ```
-yarn global add create-react-app 
-
+$ yarn global add create-react-app 
 ```
 
 ### 3. create-react-app으로 리액트 앱 생성
 ```
-create-react-app (앱 이름)
+$ create-react-app (앱 이름)
 ```
 을 입력하면 리액트 앱이 생성된다.
 
@@ -108,8 +107,8 @@ create-react-app (앱 이름)
 
 ### 4. 리액트 앱 구동
 ```
-cd (앱 이름)
+$ cd (앱 이름)
 
-yarn start
+$ yarn start
 ```
 크롬 브라우저를 통해 자동으로 구동된다.
