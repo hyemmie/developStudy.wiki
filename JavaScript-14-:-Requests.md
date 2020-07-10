@@ -28,7 +28,7 @@
 
 > 1. non-blocking properties :  '비동기로 처리했다' 라는 말을 주로 사용하는데 이는 수행하고자 하는 작업이 '논블로킹'임을 내포하는 한다.  blocking vs non-blocking (https://siyoon210.tistory.com/147)
 > 2. asynchronous
-> 3.  event loop : 비동기적 함수 호출을 관리. 프로그램이 실행되면 함수호출은 콜 스택에 저장된다. 그리고 함수들은 별개의 큐에 보내진다. 콜 스택이 비게되면 큐에 있는 함수가 하나씩 콜 스택으로 옮겨져 실행된다. 
+> 3.  event loop : 비동기적 함수 호출을 관리. 프로그램이 실행되면 함수호출은 콜 스택에 저장된다. 그리고 함수들은 별개의 큐에 보내진다. 콜 스택이 비게되면 큐에 있는 함수가 하나씩 콜 스택으로 옮겨져 실행된다. (https://www.zerocho.com/category/JavaScript/post/597f34bbb428530018e8e6e2)
 
 -----
 
