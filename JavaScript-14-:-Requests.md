@@ -18,8 +18,8 @@
 <br>
 
 자바스크립트의 XHR 오브젝트를 활용하여 GET, POST *request*를 만들 수 있다.
-> - XHR(XMLHttpRequest) :  AJAX 요청을 생성하는 JavaScript API입니다. XHR의 메서드로 브라우저와 서버간의 네트워크 요청을 전송할 수 있다. 
 > - AJAX(Asynchronous JavaScript And XML) : HTTP를 이용하여 서버와 통신하는 방법으로 XMLHttpRequest 객체를 사용한다. JSON, XML, HTML 그리고 일반 텍스트 형식 등을 포함한 다양한 포맷을 주고 받을 수 있다. AJAX의 강력한 특징은 페이지 전체를 리프레쉬 하지 않고서도 수행 되는 "비동기성"이고 이러한 비동기성을 통해 사용자의 Event가 있으면 전체 페이지가 아닌 일부분만을 업데이트 할 수 있게 해준다.
+> - XHR(XMLHttpRequest) :  AJAX 요청을 생성하는 JavaScript API입니다. XHR의 메서드로 브라우저와 서버간의 네트워크 요청을 전송할 수 있다. 
 > - JSON(JavaScript Object Notation) : {key: value} 형식으로 구성된 데이터 포맷의 한 형식
 >  > 1. 프로그램 언어나 사용되는 플랫폼에 상관없이 사용할 수 있다.
 >  > 2. 직렬화(serialize) : object -> string // `let json = JSON.stringify(obj)` 이때, 오브젝트의 메서드는 변환되지 않는다.
