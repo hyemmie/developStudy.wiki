@@ -239,3 +239,34 @@ Promise.all([promise1, promise2, promise3]).then((values) => {
 
 ### 핵심은 then catch 로 콜백 지옥을 탈출하는 것!
 
+
+```js
+콜백 사용
+function first(callback) {
+    console.log('1')
+    callback()
+}
+function second(callback) {
+    setTimeout(function(){
+    console.log('2')
+    callback()
+    }, 2000)   
+}
+function third(callback) {
+    setTimeout(function(){
+    console.log('3')
+    callback()
+    }, 1000)
+}
+function fourth() {
+    console.log('4')
+}
+
+first(function(){
+    second(function(){
+        third(function(){
+            fourth()
+        })
+    })
+})
+```
