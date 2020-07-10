@@ -164,6 +164,35 @@ new Promise(function(resolve, reject){
 
 - Rejected가 되면 다음 `.catch()`로 넘어간다.
 
+```js
+new Promise((resolve, reject) => {
+    console.log('Initial');
+    reject();
+})
+.then(() => {
+    console.log('Do this');
+    reject();
+})
+.then(() => {
+    console.log('catch?');
+})
+.catch(() => {
+    console.log('Do that');
+     resolve();
+})
+.then(() => {
+    console.log('whatever happened before');
+})
+.then(() => {
+    console.log('whatever happened before');
+})
+.catch(() => {
+    console.log('exception2')
+})
+```
+
+
+
 
 
 ### 자주 저지르는 실수!
