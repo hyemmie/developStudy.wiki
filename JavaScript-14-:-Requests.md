@@ -24,7 +24,7 @@
 >  > 1. 프로그램 언어나 사용되는 플랫폼에 상관없이 사용할 수 있다.
 >  > 2. 직렬화(serialize) : object -> string // `let json = JSON.stringify(obj)` 이때, 오브젝트의 메서드는 변환되지 않는다.
 >  > 3. deserialize : string -> object // `const obj = JSON.parse(jsonObj)`
-
+>  > (https://www.youtube.com/watch?v=FN_D4Ihs3LE)
 
 > 1. non-blocking properties :  '비동기로 처리했다' 라는 말을 주로 사용하는데 이는 수행하고자 하는 작업이 '논블로킹'임을 내포하는 한다.  blocking vs non-blocking (https://siyoon210.tistory.com/147)
 > 2. asynchronous
