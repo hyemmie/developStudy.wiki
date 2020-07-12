@@ -1,12 +1,69 @@
-미완성
-Scope
+# Scope
 
-블록 {}
+### Scope란
 
-Scope : 변수가 선언되는 범위
+스코프란 **변수가 선언되는 범위**를 의미한다.
 
-- Block Scope
-- Global Scope
+### Block
+
+블록은 중괄호 `{ }` 로 묶인 부분을 의미한다. (Object, Class, Function 등등)
+
+### Scope 의 종류
+
+스코프는 아래와 같이 분류할 수 있다. 
+
+- **Global Scope(전역 스코프)**
+- **Local Scope(지역 스코프)**
+  - **Function Scope(함수 스코프)**
+  - **Block Scope(블록 스코프)**
+
+#### Global Scope
+
+변수가 함수 바깥이나 중괄호 `{}` 바깥에 선언되었다면, **Global Scope**에 정의되었다고 한다.
+
+전역 변수를 선언하면, 코드 전체에서 해당 변수를 사용할 수 있다.
+
+그러나 변수의 충돌을 막기 위해 전역 변수를 선언하는 것은 피하는 게 좋다(재선언, 재할당 에러)
+
+> Node.js 에서는 전역스코프를 다르게 정의한다고 한다(추후에 찾아볼 것)
+
+#### Local Scope
+
+변수를 코드의 특정 부분에서만 사용할 수 있다면, **Local Scope**에 정의되었다고 한다.
+
+지역변수에는 Function Scope 와 Block Scope 의 두 종류가 존재한다.
+
+##### Function Scope
+
+함수 내부에서 변수를 선언하면, **Function Scope**에 정의되었다고 한다.
+
+##### Block Scope
+
+
+
+잠깐!
+
+함수 선언식(function declaration)
+
+```js
+function test() {}
+```
+
+함수 표현식(function expression)
+
+```js
+const test = function() {}
+
+const test = () => {}
+```
+
+
+
+
+
+<img src="https://miro.medium.com/max/1250/1*94wTu61tmltShnyb5U0kgw.png"  />
+
+
 
 블록 밖에서는 블록 안의 변수를 볼 수 **없다.**
 
@@ -67,4 +124,3 @@ outer();
 console.log(enemy); // undefined	//enemy는 어디 있지?
 
 ```
-
