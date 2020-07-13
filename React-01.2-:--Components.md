@@ -51,11 +51,11 @@ DOM은 리액트 에서 사용되지만 리액트의 일부가 아니다. 다른
 
 ``` Javascript
  class Hello extends React.Component {
-render() {
-return (
-<div>Hello {this.props.name}</div>
-);
-}
+    render() {
+        return (
+            <div>Hello {this.props.name}</div>
+        );
+    }
 }
 ```  
 
